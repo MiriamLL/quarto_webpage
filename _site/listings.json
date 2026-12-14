@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/blog/2026-12-15-qgis-googlemaps/qgis_googlemaps.html",
       "/blog/2026-11-25-qgis-ice/qgis_ice.html",
       "/blog/2026-10-14-qgis-salinity/qgis_salinity.html",
       "/blog/2026-09-25-qgis-grid/qgis_grid.html",

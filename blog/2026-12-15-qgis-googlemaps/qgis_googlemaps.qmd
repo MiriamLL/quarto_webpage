@@ -1,0 +1,75 @@
+---
+title: "Add google maps in QGIS"
+description: |
+  In this blog post, we'll explore add add googlemaps as background in QGIS. 
+author:
+  - name: Miriam Lerma
+    url: {}
+date: 2026-12-15
+image: googlemaps_front.jpg
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    toc-location: left
+categories:
+  - qgis
+  - Y2026
+---
+
+# Intro
+
+This post explains how to add Google Maps to QGIS and use it as a background map.
+
+# Browser Panel
+
+To add a Google Satellite map in QGIS, go to View > Panels > Browser Panel to activate the Browser panel.
+
+```{r, echo=FALSE}
+import_directory<-paste0(here::here(),"/blog/2026-12-15-qgis-googlemaps/")
+```
+
+```{r, echo=FALSE, out.width = "80%"}
+knitr::include_graphics(paste0(import_directory,"/Activate_browser.png"))
+```
+
+
+In the Browser panel, expand XYZ Tiles, then right-click and select New Connection.
+
+```{r, echo=FALSE, out.width = "80%"}
+knitr::include_graphics(paste0(import_directory,"/New-connection.png"))
+```
+
+A new window will appear where you can configure your map connection.
+
+Enter a name for your map and paste the corresponding URL.
+
+There are many different map providers and options available. You can find some examples here: [Google URLs](https://hatarilabs.com/ih-en/how-to-add-a-google-map-in-qgis-3-tutorial).
+
+Once you have entered the details, click OK to create the connection.
+
+To load the map into QGIS, simply double-click its name under XYZ Tiles in the Browser panel. The map will then appear as a new layer in your project.
+
+```{r, echo=FALSE, out.width = "80%"}
+knitr::include_graphics(paste0(import_directory,"/URL.png"))
+```
+
+
+# Layout
+
+If you have already created a layout in QGIS, simply open it. Otherwise please refer to previous post for instructions. 
+
+```{r, echo=FALSE, out.width = "80%"}
+knitr::include_graphics(paste0(import_directory,"/Layouts.png"))
+```
+
+# Final
+
+For the final layout, I have added the German Exclusive Economic Zone (EEZ) of the Baltic Sea, along with a scale bar and a north arrow. 
+I also changed all text to white to improve readability and contrast against the background map.
+
+```{r, echo=FALSE, out.width = "80%"}
+knitr::include_graphics(paste0(import_directory,"/BalticSea_google.jpeg"))
+```
+
+
