@@ -1323,6 +1323,13 @@
     "text": "Final\nFor the final layout, I added the names of key locations and included a legend to illustrate the different ice concentration classes. For instructions on how to add place names, country boundaries, and a scale bar, please refer to my previous posts."
   },
   {
+    "objectID": "blog/2026-12-15-qgis-googlemaps/qgis_googlemaps.html",
+    "href": "blog/2026-12-15-qgis-googlemaps/qgis_googlemaps.html",
+    "title": "Add google maps in QGIS",
+    "section": "",
+    "text": "Intro\nThis post explains how to add Google Maps to QGIS and use it as a background map.\n\n\nBrowser Panel\nTo add a Google Satellite map in QGIS, go to View > Panels > Browser Panel to activate the Browser panel.\n\n\n\n\n\n\n\n\nIn the Browser panel, expand XYZ Tiles, then right-click and select New Connection.\n\n\n\n\n\nA new window will appear where you can configure your map connection.\nEnter a name for your map and paste the corresponding URL.\nThere are many different map providers and options available. You can find some examples here: Google URLs.\nOnce you have entered the details, click OK to create the connection.\nTo load the map into QGIS, simply double-click its name under XYZ Tiles in the Browser panel. The map will then appear as a new layer in your project.\n\n\n\n\n\n\n\nLayout\nIf you have already created a layout in QGIS, simply open it. Otherwise please refer to previous post for instructions.\n\n\n\n\n\n\n\nFinal\nFor the final layout, I have added the German Exclusive Economic Zone (EEZ) of the Baltic Sea, along with a scale bar and a north arrow. I also changed all text to white to improve readability and contrast against the background map."
+  },
+  {
     "objectID": "blog.html",
     "href": "blog.html",
     "title": "Blog",
@@ -1839,110 +1846,5 @@
     "title": "Teaching",
     "section": "",
     "text": "Choosing a journal\n\n\n\n\n\nA file with a decision tree that might help you choose the most suitable journal for publishing your research. Links to journals are included.\n\n\n\n\n\n\nApr 1, 2025\n\n\n\n\n\n\n  \n\n\n\n\nAI Tools in Research\n\n\n\n\n\nA presentation with a compilation of AI Tools and its implications in research.\n\n\n\n\n\n\nFeb 19, 2025\n\n\n\n\n\n\n  \n\n\n\n\nAnimal tracking\n\n\n\n\n\nA curated collection of my blog posts focused on animal tracking analysis.\n\n\n\n\n\n\nDec 6, 2024\n\n\nMiriam Lerma\n\n\n\n\n\n\n  \n\n\n\n\nPlotting\n\n\n\n\n\nUsing ggplot to create plots and maps.\n\n\n\n\n\n\nJun 6, 2023\n\n\nMiriam Lerma\n\n\n\n\n\n\n  \n\n\n\n\nTracking\n\n\n\n\n\nA presentation with tips and tools to put you analyses on a workflow.\n\n\n\n\n\n\nJun 6, 2023\n\n\nMiriam Lerma\n\n\n\n\n\n\n  \n\n\n\n\nData wrangling\n\n\n\n\n\nLoad data, basic calculations, tidydata, pipe operations, join and export data frames.\n\n\n\n\n\n\nMay 8, 2023\n\n\nMiriam Lerma\n\n\n\n\n\n\n  \n\n\n\n\nIntro to R\n\n\n\n\n\nFirst steps into R. Install or update R. Workspace panes. Packages. Directories. Load data.\n\n\n\n\n\n\nApr 18, 2023\n\n\nMiriam Lerma\n\n\n\n\n\n\n  \n\n\n\n\nClase de Rmd\n\n\n\n\n\nDesde como crear documentos en Rmd hasta como compartirlos.\n\n\n\n\n\n\nMar 16, 2021\n\n\nMiriam Lerma\n\n\n\n\n\n\n  \n\n\n\n\nClase R desde cero\n\n\n\n\n\nDesde como abrir R y RStudio hasta como exportar tus gráficos, la idea es que este curso te haga sentir cómodo trabajando tus datos y análisis en R.\n\n\n\n\n\n\nJan 28, 2021\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_googlemaps.html",
-    "href": "blog/2026-12-15-qgis-density/qgis_googlemaps.html",
-    "title": "Add raster in QGIS",
-    "section": "",
-    "text": "This post shows how to add google maps in QGIS to use as background.\n\n\nFor this exercise we used the release candidate of QGIS, but every version has the option to create new layers, so no worries in which version you are using.\n\n\n\n\n\n\n\n\n\nIf you still dont have it, here is the link for download QGIS\n\n\n\nIn earlier QGIS versions, there was a plugin called Open Layers plugin, but is not available anymore (as far as I am aware of).\nNow to add a google satellite map in your QGIS you could do the following:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nYou need to give it a name and the URL\nThere are many options of maps, you can look at some here: Google URLs\nWe will use Open Street Map: https://tile.openstreetmap.org/{z}/{x}/{y}.png for the example.\n\n\n\n\n\nOnce you have create the connection, double click on the name and the map should be loaded as a layer.\n\n\n\n\n\nReady to Use!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nI recommend to click on the three dots to select also the directory\nIn the exercise, we will create a polygon, therefore, select Polygon in Geometry type\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe areas will start to look red\nKeep clicking until you have a more or less the polygon you want\nWhen you finish you should add an id, here I used the number 1 for an example\n\n\n\n\n\nNow you should have a polygon!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n… Now you are done!\nI hope this helped you.\n\n\n\n\nFor continuing learning, here are other uses of google maps:\n\nMedium\n\nAdd background map\n\nGoogle API\n\nGoogle URLs"
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density.html",
-    "href": "blog/2026-12-15-qgis-density/qgis_density.html",
-    "title": "Add raster in QGIS",
-    "section": "",
-    "text": "In this blog post, we’ll create an density map from the Baltic Sea."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density.html#visualize-1",
-    "href": "blog/2026-12-15-qgis-density/qgis_density.html#visualize-1",
-    "title": "Add raster in QGIS",
-    "section": "Visualize",
-    "text": "Visualize\nCheck which values fall inside the area of interest\n\nggplot() +\n  geom_sf(data = st_transform(DE_EEZ, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = st_transform(DE_coast, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = grid_germany,fill = \"grey90\",color = \"grey40\") +\n  geom_sf(data = st_transform(Europe_land, 4326),colour = \"grey\",fill = \"grey\")+\n  geom_sf(data = data_sf,aes(color = density,size = density)) +\n  coord_sf() +\n  theme_minimal() +\n  labs(\n    x = \"Longitude\",\n    y = \"Latitude\")+\n  coord_sf(xlim = c(9,15),\n           ylim = c(53,56))\n\nCoordinate system already present.\nℹ Adding new coordinate system, which will replace the existing one."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density.html#keep-only-those-ones-inside-the-grid-of-interest",
-    "href": "blog/2026-12-15-qgis-density/qgis_density.html#keep-only-those-ones-inside-the-grid-of-interest",
-    "title": "Add raster in QGIS",
-    "section": "Keep only those ones inside the grid of interest",
-    "text": "Keep only those ones inside the grid of interest\n\ndata_inside_grid <- sf::st_join(grid_germany,data_sf,join = sf::st_intersects,left = FALSE)"
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density.html#visualize-2",
-    "href": "blog/2026-12-15-qgis-density/qgis_density.html#visualize-2",
-    "title": "Add raster in QGIS",
-    "section": "Visualize",
-    "text": "Visualize\nCheck which values fall inside the area of interest\n\nggplot() +\n  geom_sf(data = st_transform(DE_EEZ, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = st_transform(DE_coast, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = grid_germany,fill = \"grey90\",color = \"grey40\") +\n  geom_sf(data = st_transform(Europe_land, 4326),colour = \"grey\",fill = \"grey\")+\n  geom_sf(data = data_inside_grid,aes(fill = density)) +\n  coord_sf() +\n  theme_minimal() +\n  labs(\n    x = \"Longitude\",\n    y = \"Latitude\")+\n  coord_sf(xlim = c(9,15),\n           ylim = c(53,56))\n\nCoordinate system already present.\nℹ Adding new coordinate system, which will replace the existing one."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density_using_R.html",
-    "href": "blog/2026-12-15-qgis-density/qgis_density_using_R.html",
-    "title": "Add raster in QGIS",
-    "section": "",
-    "text": "In this blog post, we’ll create an density map from the Baltic Sea."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density_using_R.html#visualize-1",
-    "href": "blog/2026-12-15-qgis-density/qgis_density_using_R.html#visualize-1",
-    "title": "Add raster in QGIS",
-    "section": "Visualize",
-    "text": "Visualize\nCheck which values fall inside the area of interest\n\nggplot() +\n  geom_sf(data = st_transform(DE_EEZ, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = st_transform(DE_coast, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = grid_germany,fill = \"grey90\",color = \"grey40\") +\n  geom_sf(data = st_transform(Europe_land, 4326),colour = \"grey\",fill = \"grey\")+\n  geom_sf(data = data_sf,aes(color = density,size = density)) +\n  coord_sf() +\n  theme_minimal() +\n  labs(\n    x = \"Longitude\",\n    y = \"Latitude\")+\n  coord_sf(xlim = c(9,15),\n           ylim = c(53,56))\n\nCoordinate system already present.\nℹ Adding new coordinate system, which will replace the existing one."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density_using_R.html#keep-only-those-ones-inside-the-grid-of-interest",
-    "href": "blog/2026-12-15-qgis-density/qgis_density_using_R.html#keep-only-those-ones-inside-the-grid-of-interest",
-    "title": "Add raster in QGIS",
-    "section": "Keep only those ones inside the grid of interest",
-    "text": "Keep only those ones inside the grid of interest\n\ndata_inside_grid <- sf::st_join(grid_germany,data_sf,join = sf::st_intersects,left = FALSE)"
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_density_using_R.html#visualize-2",
-    "href": "blog/2026-12-15-qgis-density/qgis_density_using_R.html#visualize-2",
-    "title": "Add raster in QGIS",
-    "section": "Visualize",
-    "text": "Visualize\nCheck which values fall inside the area of interest\n\nggplot() +\n  geom_sf(data = st_transform(DE_EEZ, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = st_transform(DE_coast, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = grid_germany,fill = \"grey90\",color = \"grey40\") +\n  geom_sf(data = st_transform(Europe_land, 4326),colour = \"grey\",fill = \"grey\")+\n  geom_sf(data = data_inside_grid,aes(fill = density)) +\n  coord_sf() +\n  theme_minimal() +\n  labs(\n    x = \"Longitude\",\n    y = \"Latitude\")+\n  coord_sf(xlim = c(9,15),\n           ylim = c(53,56))\n\nCoordinate system already present.\nℹ Adding new coordinate system, which will replace the existing one."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_trajectory.html",
-    "href": "blog/2026-12-15-qgis-density/qgis_trajectory.html",
-    "title": "Add raster in QGIS",
-    "section": "",
-    "text": "In this blog post, we’ll create an density map from the Baltic Sea."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_trajectory.html#visualize-1",
-    "href": "blog/2026-12-15-qgis-density/qgis_trajectory.html#visualize-1",
-    "title": "Add raster in QGIS",
-    "section": "Visualize",
-    "text": "Visualize\nCheck which values fall inside the area of interest\n\nggplot() +\n  geom_sf(data = st_transform(DE_EEZ, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = st_transform(DE_coast, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = grid_germany,fill = \"grey90\",color = \"grey40\") +\n  geom_sf(data = st_transform(Europe_land, 4326),colour = \"grey\",fill = \"grey\")+\n  geom_sf(data = data_sf,aes(color = density,size = density)) +\n  coord_sf() +\n  theme_minimal() +\n  labs(\n    x = \"Longitude\",\n    y = \"Latitude\")+\n  coord_sf(xlim = c(9,15),\n           ylim = c(53,56))\n\nCoordinate system already present.\nℹ Adding new coordinate system, which will replace the existing one."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_trajectory.html#keep-only-those-ones-inside-the-grid-of-interest",
-    "href": "blog/2026-12-15-qgis-density/qgis_trajectory.html#keep-only-those-ones-inside-the-grid-of-interest",
-    "title": "Add raster in QGIS",
-    "section": "Keep only those ones inside the grid of interest",
-    "text": "Keep only those ones inside the grid of interest\n\ndata_inside_grid <- sf::st_join(grid_germany,data_sf,join = sf::st_intersects,left = FALSE)"
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-density/qgis_trajectory.html#visualize-2",
-    "href": "blog/2026-12-15-qgis-density/qgis_trajectory.html#visualize-2",
-    "title": "Add raster in QGIS",
-    "section": "Visualize",
-    "text": "Visualize\nCheck which values fall inside the area of interest\n\nggplot() +\n  geom_sf(data = st_transform(DE_EEZ, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = st_transform(DE_coast, 4326),colour = \"black\",fill = \"transparent\")+\n  geom_sf(data = grid_germany,fill = \"grey90\",color = \"grey40\") +\n  geom_sf(data = st_transform(Europe_land, 4326),colour = \"grey\",fill = \"grey\")+\n  geom_sf(data = data_inside_grid,aes(fill = density)) +\n  coord_sf() +\n  theme_minimal() +\n  labs(\n    x = \"Longitude\",\n    y = \"Latitude\")+\n  coord_sf(xlim = c(9,15),\n           ylim = c(53,56))\n\nCoordinate system already present.\nℹ Adding new coordinate system, which will replace the existing one."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-googlemaps/qgis_googlemaps.html",
-    "href": "blog/2026-12-15-qgis-googlemaps/qgis_googlemaps.html",
-    "title": "Add google maps in QGIS",
-    "section": "",
-    "text": "Intro\nThis post explains how to add Google Maps to QGIS and use it as a background map.\n\n\nBrowser Panel\nTo add a Google Satellite map in QGIS, go to View > Panels > Browser Panel to activate the Browser panel.\n\n\n\n\n\n\n\n\nIn the Browser panel, expand XYZ Tiles, then right-click and select New Connection.\n\n\n\n\n\nA new window will appear where you can configure your map connection.\nEnter a name for your map and paste the corresponding URL.\nThere are many different map providers and options available. You can find some examples here: Google URLs.\nOnce you have entered the details, click OK to create the connection.\nTo load the map into QGIS, simply double-click its name under XYZ Tiles in the Browser panel. The map will then appear as a new layer in your project.\n\n\n\n\n\n\n\nLayout\nIf you have already created a layout in QGIS, simply open it. Otherwise please refer to previous post for instructions.\n\n\n\n\n\n\n\nFinal\nFor the final layout, I have added the German Exclusive Economic Zone (EEZ) of the Baltic Sea, along with a scale bar and a north arrow. I also changed all text to white to improve readability and contrast against the background map."
-  },
-  {
-    "objectID": "blog/2026-12-15-qgis-googlemaps/qgis_googlemaps.html#final",
-    "href": "blog/2026-12-15-qgis-googlemaps/qgis_googlemaps.html#final",
-    "title": "Add google maps in QGIS",
-    "section": "Final",
-    "text": "Final\nFor the final layout, I have added the German Exclusive Economic Zone (EEZ) of the Baltic Sea, along with a scale bar and a north arrow. I also changed all text to white to improve readability and contrast against the background map."
   }
 ]
