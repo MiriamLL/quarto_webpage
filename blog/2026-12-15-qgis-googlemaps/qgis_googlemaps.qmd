@@ -75,7 +75,7 @@ knitr::include_graphics(paste0(import_directory,"/Layouts.png"))
 For the final layout, I have added the German Exclusive Economic Zone (EEZ) of the Baltic Sea, along with a scale bar and a north arrow. 
 I also changed all text to white to improve readability and contrast against the background map.
 
-```{r, echo=FALSE, out.width = "80%"}
+```{r, echo=FALSE, out.width = "100%"}
 knitr::include_graphics(paste0(import_directory,"/BalticSea_google.jpeg"))
 ```
 
