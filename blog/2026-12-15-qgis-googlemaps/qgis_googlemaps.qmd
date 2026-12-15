@@ -1,7 +1,7 @@
 ---
 title: "Add google maps in QGIS"
 description: |
-  In this blog post, we'll explore add add googlemaps as background in QGIS. 
+  In this blog post, we'll explore how to add googlemaps as background in QGIS. 
 author:
   - name: Miriam Lerma
     url: {}
@@ -19,7 +19,7 @@ categories:
 
 # Intro
 
-This post explains how to add Google Maps to QGIS and use it as a background map.
+This post explains how to add Google Maps to QGIS and use it as a background.
 
 # Browser Panel
 
@@ -46,14 +46,21 @@ Enter a name for your map and paste the corresponding URL.
 
 There are many different map providers and options available. You can find some examples here: [Google URLs](https://hatarilabs.com/ih-en/how-to-add-a-google-map-in-qgis-3-tutorial).
 
-Once you have entered the details, click OK to create the connection.
+Some options are: 
+Roadmap http://mt0.google.com/vt/lyrs=m&hl=en&x={x}&y={y}&z={z} 
+Terrain http://mt0.google.com/vt/lyrs=p&hl=en&x={x}&y={y}&z={z}
+Altered roadmap http://mt0.google.com/vt/lyrs=r&hl=en&x={x}&y={y}&z={z}
+Satellite only http://mt0.google.com/vt/lyrs=s&hl=en&x={x}&y={y}&z={z}
+Terrain only http://mt0.google.com/vt/lyrs=t&hl=en&x={x}&y={y}&z={z}
+Hybrid http://mt0.google.com/vt/lyrs=y&hl=en&x={x}&y={y}&z={z}
 
-To load the map into QGIS, simply double-click its name under XYZ Tiles in the Browser panel. The map will then appear as a new layer in your project.
+Copy and paste this information in URL, and once you have entered the details, click OK to create the connection.
 
 ```{r, echo=FALSE, out.width = "80%"}
 knitr::include_graphics(paste0(import_directory,"/URL.png"))
 ```
 
+To load the map into QGIS, simply double-click its name under XYZ Tiles in the Browser panel. The map will then appear as a new layer in your project.
 
 # Layout
 

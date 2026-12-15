@@ -8,7 +8,7 @@
 
 <meta name="author" content="Miriam Lerma">
 <meta name="dcterms.date" content="2026-12-15">
-<meta name="description" content="In this blog post, we’ll explore add add googlemaps as background in QGIS.">
+<meta name="description" content="In this blog post, we’ll explore how to add googlemaps as background in QGIS.">
 
 <title>Add google maps in QGIS</title>
 <style>
@@ -151,7 +151,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    <p>In this blog post, we’ll explore add add googlemaps as background in QGIS.</p>
+    <p>In this blog post, we’ll explore how to add googlemaps as background in QGIS.</p>
   </div>
 </div>
 
@@ -180,7 +180,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="intro" class="level1">
 <h1>Intro</h1>
-<p>This post explains how to add Google Maps to QGIS and use it as a background map.</p>
+<p>This post explains how to add Google Maps to QGIS and use it as a background.</p>
 </section>
 <section id="browser-panel" class="level1">
 <h1>Browser Panel</h1>
@@ -202,13 +202,14 @@ ul.task-list li input[type="checkbox"] {
 <p>A new window will appear where you can configure your map connection.</p>
 <p>Enter a name for your map and paste the corresponding URL.</p>
 <p>There are many different map providers and options available. You can find some examples here: <a href="https://hatarilabs.com/ih-en/how-to-add-a-google-map-in-qgis-3-tutorial">Google URLs</a>.</p>
-<p>Once you have entered the details, click OK to create the connection.</p>
-<p>To load the map into QGIS, simply double-click its name under XYZ Tiles in the Browser panel. The map will then appear as a new layer in your project.</p>
+<p>Some options are: Roadmap http://mt0.google.com/vt/lyrs=m&amp;hl=en&amp;x={x}&amp;y={y}&amp;z={z} Terrain http://mt0.google.com/vt/lyrs=p&amp;hl=en&amp;x={x}&amp;y={y}&amp;z={z} Altered roadmap http://mt0.google.com/vt/lyrs=r&amp;hl=en&amp;x={x}&amp;y={y}&amp;z={z} Satellite only http://mt0.google.com/vt/lyrs=s&amp;hl=en&amp;x={x}&amp;y={y}&amp;z={z} Terrain only http://mt0.google.com/vt/lyrs=t&amp;hl=en&amp;x={x}&amp;y={y}&amp;z={z} Hybrid http://mt0.google.com/vt/lyrs=y&amp;hl=en&amp;x={x}&amp;y={y}&amp;z={z}</p>
+<p>Copy and paste this information in URL, and once you have entered the details, click OK to create the connection.</p>
 <div class="cell">
 <div class="cell-output-display">
 <p><img src="URL.png" class="img-fluid" style="width:80.0%"></p>
 </div>
 </div>
+<p>To load the map into QGIS, simply double-click its name under XYZ Tiles in the Browser panel. The map will then appear as a new layer in your project.</p>
 </section>
 <section id="layout" class="level1">
 <h1>Layout</h1>
